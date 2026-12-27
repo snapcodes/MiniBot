@@ -1,0 +1,9 @@
+{
+    "geode": "6.0.0",
+    "gd": { "android": "2.2091", "ios": "2.2091", "win": "2.2091" },
+    "id": "yourname.minibot",
+    "name": "Mini Bot",
+    "version": "v1.1.0",
+    "developer": "yourname",
+    "description": "Record and play back macros, with practice mode support."
+}
